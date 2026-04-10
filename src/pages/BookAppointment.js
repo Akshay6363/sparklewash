@@ -13,10 +13,6 @@ const addons = [
 
 const pricingMap = { 'Express Wash':299,'Full Detail':799,'Deep Clean':1499,'Paint Protection':1999,'Glass Polish':499,'Premium Wax':999,'Interior Only':599,'Underbody Wash':199 };
 
-function getTodayStr() {
-  const today = new Date();
-  return today.toISOString().split('T')[0];
-}
 
 function getDates() {
   const dates = [];
